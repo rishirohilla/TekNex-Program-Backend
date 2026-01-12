@@ -1,0 +1,30 @@
+# Compiled output
+**/target/
+
+# IDE files
+**/.idea/
+**/*.iml
+**/.vscode/
+**/*.swp
+
+# OS files
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Maven
+**/pom.xml.tag
+**/pom.xml.releaseBackup
+**/pom.xml.versionsBackup
+**/pom.xml.next
+**/release.properties
+
+# Environment
+**/.env
+*.env
+
+# Planning files (internal use only)
+**/multi-tenant-lead-management-plan.md
